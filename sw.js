@@ -1,5 +1,5 @@
-const CACHE='wish-shell-v2';
-const ASSETS=['./','./index.html','./styles.css','./app.js?v=2','./config.js?v=2','./qr.js','./manifest.webmanifest','./assets/logo.png','./assets/icon-192.png','./assets/icon-512.png'];
+const CACHE='wish-shell-v4';
+const ASSETS=['./','./index.html','./styles.css?v=4','./app.js?v=4','./config.js?v=4','./qr.js','./manifest.webmanifest','./assets/logo.png','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(
   caches.open(CACHE).then(c=>c.addAll(ASSETS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())
 ));
